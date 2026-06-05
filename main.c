@@ -35,10 +35,6 @@ int main(){
     char *input = read_file(img);
     render_scr(input);
     getch();
-
-    //TODO: get to the end of the screen and write the possible commands:
-    //O - Load File    Q - Quit
-    //TODO: if there's a color that you dont recognize, show it as white
     endwin();
     return EXIT_SUCCESS;
 }
@@ -59,7 +55,6 @@ void init_colors(){
 FILE *open_file(){
     FILE *file;
     char input[1024];
-    //short val = 0xff; //How to store hex values
     do{
         attroff(COLOR_PAIR(SYS_ERROR));
         attron(COLOR_PAIR(SYS_NEUTRAL));
